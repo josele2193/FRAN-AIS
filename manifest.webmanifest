@@ -1,0 +1,17 @@
+{
+  "name": "FRANÇAIS · Tu academia personal",
+  "short_name": "FRANÇAIS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#172554",
+  "description": "Aprende francés de Francia con tu academia personal.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
